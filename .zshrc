@@ -4,6 +4,7 @@ ZSH_THEME="random"
 
 path+=~/.cargo/bin
 path+=~/.local/bin
+path+=~/.nimble/bin
 path+=~/go/bin
 
 plugins=(
