@@ -24,3 +24,11 @@ import_local_zshrc() {
 }
 import_local_zshrc
 
+import_secrets() {
+  local target="$HOME/.secrets.env"
+  if [ -r "${target}" ]; then
+    source "${target}"
+  fi
+}
+import_secrets
+
